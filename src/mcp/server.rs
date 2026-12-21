@@ -344,9 +344,7 @@ impl TvscreenerMcp {
 ///
 /// Returns transport / protocol errors from rmcp.
 pub async fn run() -> Result<(), Box<dyn std::error::Error + Send + Sync>> {
-    let server = TvscreenerMcp;
-    let service = server.serve(stdio()).await?;
-    service.waiting().await?;
+    TvscreenerMcp.serve(stdio()).await?.waiting().await?;
     Ok(())
 }
 
