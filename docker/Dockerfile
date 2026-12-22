@@ -79,7 +79,7 @@ RUN touch src/lib.rs \
 # ---------------------------------------------------------------------------
 FROM ${RUNTIME_IMAGE} AS runtime
 
-ARG APP_VERSION=1.1.0
+ARG APP_VERSION=1.1.3
 
 WORKDIR /app
 

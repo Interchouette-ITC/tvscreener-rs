@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.1.3] - 2026-12-22
+
+### Changed
+
+- Patch release to rebuild Hub and GHCR images from current `dev`
+- Dependency and edition updates landed on `dev` since 1.1.2
+
 ## [1.1.2] - 2026-10-17
 
 ### Changed
